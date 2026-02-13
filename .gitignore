@@ -1,0 +1,43 @@
+# Environment and secrets
+.env
+*.env.local
+backend/.env
+vulnerability-scanner/backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Node
+node_modules/
+vulnerability-scanner/frontend/node_modules/
+vulnerability-scanner/frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Reports and uploads (optional: remove if you want to track sample reports)
+vulnerability-scanner/reports/*.pdf
+/tmp/
+
+# Docker
+*.log
